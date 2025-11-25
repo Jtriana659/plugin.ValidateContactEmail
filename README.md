@@ -1,4 +1,5 @@
 # Dynamics 365 Plugin - Validate Contact Email
+<img src="./logo.svg" width="420"/>
 
 Este repositorio contiene un plugin desarrollado para Microsoft Dynamics 365 / Dataverse que valida el campo **emailaddress1** del Contacto y bloquea la creación o actualización si el valor está vacío.
 
